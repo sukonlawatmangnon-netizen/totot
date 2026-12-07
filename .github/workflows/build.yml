@@ -15,19 +15,15 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      # ซิปนี้ไม่มี gradlew จึงให้ Actions ติดตั้ง Gradle เอง (ForgeGradle 6.0 ใช้กับ 8.1.1)
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: 8.1.1
+          gradle-version: 8.8
 
       - name: Build
-        run: |
-          DIR=$(dirname "$(find . -name build.gradle -not -path '*/node_modules/*' | head -n1)")
-          echo "Building in: $DIR"
-          cd "$DIR"
-          gradle build --no-daemon --stacktrace
+        run: gradle build --no-daemon
 
-      - uses: actions/upload-artifact@v4
+      - name: Upload jar
+        uses: actions/upload-artifact@v4
         with:
-          name: 67-jar
-          path: "**/build/libs/*.jar"v
+          name: greatsheep-jar
+          path: build/libs/*.jar
