@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="forgottensheep"
+version="1.0.0"
+displayName="The Forgotten Great One (อยากยิ่งใหญ่)"
+description='''
+แกะขนเทาผู้เป็นเพื่อนคุณ... จนกว่าความไว้ใจจะหมดลง
+ผู้ยิ่งใหญ่ที่ถูกลืม - ผู้พิทักษ์ป่าโบราณ บอส 3 ร่าง พร้อมสิบสองกร
+'''
+
+[[dependencies.forgottensheep]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.forgottensheep]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

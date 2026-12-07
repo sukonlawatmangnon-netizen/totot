@@ -1,0 +1,16 @@
+{
+  "itemGroup.forgottensheep": "แกะผู้ยิ่งใหญ่",
+  "item.forgottensheep.chosen_sword": "ดาบผู้ถูกเลือก",
+  "item.forgottensheep.chosen_bow": "ธนูผู้ถูกเลือก",
+  "item.forgottensheep.twelve_hands_core": "แก่นสิบสองกร",
+  "item.forgottensheep.hero_helmet": "เกราะของวีรบุรุษ - หมวก",
+  "item.forgottensheep.hero_chestplate": "เกราะของวีรบุรุษ - เสื้อเกราะ",
+  "item.forgottensheep.hero_leggings": "เกราะของวีรบุรุษ - กางเกง",
+  "item.forgottensheep.hero_boots": "เกราะของวีรบุรุษ - รองเท้า",
+  "item.forgottensheep.future_helmet": "เกราะจากอนาคต - หมวก",
+  "item.forgottensheep.future_chestplate": "เกราะจากอนาคต - เสื้อเกราะ",
+  "item.forgottensheep.future_leggings": "เกราะจากอนาคต - กางเกง",
+  "item.forgottensheep.future_boots": "เกราะจากอนาคต - รองเท้า",
+  "entity.forgottensheep.great_sheep": "อยากยิ่งใหญ่",
+  "entity.forgottensheep.forgotten_guardian": "ผู้ยิ่งใหญ่ที่ถูกลืม"
+}
